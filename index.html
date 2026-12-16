@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Neil Tuballa</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -26,11 +27,14 @@
       top: 0;
       height: 100vh;
     }
+    .logo { width: 56px; height: 56px; margin: 0 auto 24px; display: block; }
     .portrait {
       width: 160px;
       height: 160px;
       border-radius: 50%;
       object-fit: cover;
+      display: block;
+      margin: 0 auto;
     }
     .name {
       margin-top: 20px;
@@ -103,7 +107,6 @@
       margin-bottom: 16px;
     }
     section p { line-height: 1.7; color: #444; }
-    .logo { width: 56px; height: 56px; margin-bottom: 20px; }
 
     @media (max-width: 760px) {
       body { flex-direction: column; }
@@ -112,12 +115,12 @@
       main { padding: 48px 24px; }
     }
   </style>
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
 </head>
 <body>
-<img class="logo" src="logo.svg" alt="NT logo">
+
   <aside class="sidebar">
     <div>
+      <img class="logo" src="logo.svg" alt="NT logo">
       <img class="portrait" src="portrait.png" alt="Portrait of Neil Tuballa">
       <h3 class="name">Neil Tuballa</h3>
       <p class="role">E-commerce Operations · AI Evaluation · Web Development</p>
