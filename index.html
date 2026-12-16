@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neil Tuballa</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      color: #1a1a1a;
+      background: #fff;
+      display: flex;
+      min-height: 100vh;
+    }
+    .sidebar {
+      width: 25%;
+      min-width: 260px;
+      background: #f1f2f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 48px 24px 24px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+    .portrait {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .name {
+      margin-top: 20px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 24px;
+      text-align: center;
+    }
+    .role {
+      margin-top: 8px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-align: center;
+      color: #555;
+    }
+    .location {
+      margin-top: 4px;
+      font-size: 12px;
+      color: #0066cc;
+      text-align: center;
+    }
+    nav { margin-top: 40px; display: flex; flex-direction: column; gap: 14px; text-align: center; }
+    nav a {
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #1a1a1a;
+    }
+    nav a.active { color: #0066cc; border-bottom: 1px solid #0066cc; padding-bottom: 2px; align-self: center; }
+    nav a:hover { color: #0066cc; }
+    .copyright { font-size: 11px; color: #888; text-align: center; line-height: 1.6; }
+
+    main {
+      flex: 1;
+      padding: 80px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 900px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(40px, 5vw, 64px);
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+    .subline { font-size: 18px; line-height: 1.6; color: #444; max-width: 480px; }
+    .btn {
+      margin-top: 36px;
+      align-self: flex-start;
+      display: inline-block;
+      padding: 14px 28px;
+      border: 1px solid #1a1a1a;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #1a1a1a;
+    }
+    .btn:hover { border-color: #0066cc; color: #0066cc; }
+
+    section { margin-top: 96px; }
+    section h2 {
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #0066cc;
+      margin-bottom: 16px;
+    }
+    section p { line-height: 1.7; color: #444; }
+
+    @media (max-width: 760px) {
+      body { flex-direction: column; }
+      .sidebar { width: 100%; height: auto; position: static; padding: 32px 24px; }
+      nav { flex-direction: row; flex-wrap: wrap; justify-content: center; margin-top: 24px; }
+      main { padding: 48px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div>
+      <img class="portrait" src="portrait.png" alt="Portrait of Neil Tuballa">
+      <h3 class="name">Neil Tuballa</h3>
+      <p class="role">E-commerce Operations · AI Evaluation · Web Development</p>
+      <p class="location">Dumaguete City, Philippines</p>
+      <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 Neil Andre Tuballa<br>All rights reserved</p>
+  </aside>
+
+  <main id="home">
+    <h1>I'm an E-commerce Operator</h1>
+    <p class="subline">Building storefronts, reviewing quality, and evaluating AI voice models.</p>
+    <a href="#projects" class="btn">View Projects</a>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Two years of non-voice e-commerce operations and product quality work, including discrepancy detection and policy compliance. I also evaluate Tagalog speech-to-speech AI models and build web apps with AI-assisted coding.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p><strong>Desk Reset</strong>, a Shopify storefront. Product listings, pricing, and supplier communication.<br>
+      <strong>Team BC Workspace</strong>, a team dashboard with authentication and role-based access.<br>
+      <strong>Dumaguete Rentals</strong>, a map-based property listing platform.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <p><strong>Customer Experience Associate</strong>, ECE Contact Centers (Walmart Account), Oct 2024 – Present<br>
+      <strong>AI Voice Evaluator (Tagalog)</strong>, Outlier, Aether Live S2S Arena, 2026<br>
+      <strong>Statistical Researcher</strong>, Philippine Statistics Authority, Jul 2024 – Nov 2024</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p><strong>E-commerce:</strong> Shopify, product review, risk assessment, quality assurance<br>
+      <strong>Technical:</strong> GitHub, Supabase, HTML, CSS, JavaScript<br>
+      <strong>AI &amp; Analytics:</strong> Voice model evaluation, rubric-based scoring, data validation<br>
+      <strong>Languages:</strong> English, Tagalog</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:tneilandre20@gmail.com" style="color:#0066cc;">tneilandre20@gmail.com</a></p>
+    </section>
+  </main>
+
+</body>
+</html>
